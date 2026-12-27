@@ -1,74 +1,33 @@
-<h1 align="center">Hi there, I'm Utkarsh! 👋</h1>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1022,60:2b2350,100:8a5a8f&height=220&section=header&text=utkarsh%20bhandari&fontSize=50&fontColor=f4eefe&fontAlignY=38&desc=full%20stack%20developer%20%C2%B7%20exploring%20ai%20engineering&descAlignY=60&animation=fadeIn" alt="Utkarsh Bhandari, full stack developer" /></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2000&pause=1000&center=true&vCenter=true&width=435&lines=MERN+Stack;Next.js;TypeScript;DSA+%F0%9F%93%96;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=BB9AF7&center=true&vCenter=true&width=520&lines=building+scalable+full+stack+apps;sharpening+algorithms;exploring+AI+engineering+%E2%9C%A8" alt="What I am working on" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=utkarshX-dev&style=flat-square&color=blue" alt="Profile Views" />
+  <img src="https://camo.githubusercontent.com/6a592a59ff555f85892cb81b731c2a2a80f095771b07ce4167adbdfba2a62bb7/68747470733a2f2f6d65646961312e67697068792e636f6d2f6d656469612f76312e59326c6b505463354d4749334e6a4578655774344d445a345a57457a614731736257733259574a705a5770346233493563334178596e4e775a586478596d35686248677a4d435a6c634431324d563970626e526c636d35686246396e61575a66596e6c666157516d593351395a772f4c534b486b70524a795373355738314437422f67697068792e676966" width="360" alt="Pixel art city at sunset" />
 </p>
 
----
-
-## 💻 Tech Stack
-
-### 👨‍🏫 Languages
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-
-### 🌐 Frontend
-![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat&logo=tailwind-css)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap)
-
-### 🔧 Backend & Database
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql)
-
-### 🛠 Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code)
-![Hoppscotch](https://img.shields.io/badge/-Hoppscotch-26C281?style=flat&logo=hoppscotch&logoColor=white)
-
----
-
-
-
-## 🔥 Currently Working On
-
--  Building Scalable Full Stack apps 
--  Algorithms
-- Learning and exploring new tools & GenAI
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-## 📫 Let's Connect!
+<h3 align="center">✦ toolbox ✦</h3>
 
 <p align="center">
-  <a href="https://leetcode.com/u/Utkarsh_bhandari/" target="_blank">
-    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />
-  </a>
-  <a href="https://www.linkedin.com/in/bhandari-utkarsh/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,c,js,ts,react,nextjs,html,css,tailwind,bootstrap,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark&perline=9" alt="My tech stack" />
 </p>
 
----
+<h3 align="center">✦ activity ✦</h3>
 
-<p align="center">💻 <em>Let's build something together... ❤️</em></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=utkarshX-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" /></p>
+<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshX-dev&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" /></p>
+
+<p align="right">
+  <img src="https://camo.githubusercontent.com/a504cc979f3ec3ecb91636e89ebb72f7f8dc7a7efc021c13e8590a3e9464d072/68747470733a2f2f6d65646961332e67697068792e636f6d2f6d656469612f76312e59326c6b505463354d4749334e6a45784d7a5a775a484d3462544e6f4e6a6433636d78354e4449356133566e4f444e6c4e325671596d6c764e473878644739334e32527361535a6c634431324d563970626e526c636d35686246396e61575a66596e6c666157516d5933513963772f357852573263554b66637951672f67697068792e676966" width="180" alt="Pixel cat" />
+</p>
+
+<h3 align="center">✦ say hello ✦</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhandari-utkarsh/"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=bb9af7" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Utkarsh_bhandari/"><img src="https://img.shields.io/badge/LeetCode-1a1b27?style=for-the-badge&logo=leetcode&logoColor=bb9af7" alt="LeetCode" /></a>
+</p>
+
+<p align="center"><sub><em>let’s build something together ♡</em></sub></p>
