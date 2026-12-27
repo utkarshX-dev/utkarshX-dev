@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1022,60:2b2350,100:8a5a8f&height=220&section=header&text=utkarsh%20bhandari&fontSize=50&fontColor=f4eefe&fontAlignY=38&desc=full%20stack%20developer%20%C2%B7%20exploring%20ai%20engineering&descAlignY=60&animation=fadeIn" alt="Utkarsh Bhandari, full stack developer" /></p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1022,60:2b2350,100:8a5a8f&height=220&section=header&text=UTKARSH%20BHANDARI&fontSize=50&fontColor=f4eefe&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%C2%B7%20EXPLORING%20AI%20ENGINEERING&descAlignY=60&animation=fadeIn" alt="Utkarsh Bhandari, full stack developer" /></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=BB9AF7&center=true&vCenter=true&width=520&lines=building+scalable+full+stack+apps;sharpening+algorithms;exploring+AI+engineering+%E2%9C%A8" alt="What I am working on" />
